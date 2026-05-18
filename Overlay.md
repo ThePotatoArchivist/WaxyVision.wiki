@@ -1,4 +1,4 @@
-An overlay specifies what model a block should use when overlay conditions are met. is defined by a JSON file in `assets/<namespace>/waxyvision/overlays/<path>.json`.
+An overlay specifies what model a block should use when overlay conditions are met. It is defined by a JSON file in `assets/<namespace>/waxyvision/overlays/<path>.json`.
 
 ## Fields
 
