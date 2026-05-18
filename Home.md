@@ -1,0 +1,1 @@
+Welcome to the WaxyVision wiki! This wiki will explain how to customize WaxyVision with resourcepacks.
